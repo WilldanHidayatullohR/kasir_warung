@@ -2,3 +2,4 @@ streamlit>=1.38.0
 pandas>=2.2.0
 pyzbar>=0.1.9
 Pillow>=10.0.0
+libzbar0
